@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Adarsh%20Kushwaha&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer&descAlignY=60&descSize=18" alt="Adarsh Kushwaha banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Projects+with+React+%26+Node.js;Practicing+DSA+in+Java;Exploring+AI+Integration+in+Web+Applications;Building+My+Own+Programming+Language;Open+to+Internships+and+Entry-Level+Roles" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Projects+with+React+%26+Node.js;Crafting+Responsive+Web+Apps+with+HTML%2C+CSS+%26+JavaScript;Exploring+AI+Integration+in+Web+Applications;Open+to+Internships+and+Entry-Level+Roles" alt="Typing animation" />
 
 <br/>
 
@@ -18,12 +18,11 @@
 
 I'm **Adarsh Kushwaha**, a B.Tech Computer Science student at **NRI Group of Institutions, Bhopal (RGPV)**, graduating in **2027**.
 
-I'm passionate about full-stack web development, artificial intelligence and problem-solving. I enjoy turning ideas into working applications and learning new technologies through practical projects.
+I'm passionate about full-stack web development and artificial intelligence. I enjoy turning ideas into working applications and learning new technologies through practical projects.
 
 - 💻 Full-stack development with React, Node.js, Express and MongoDB
-- 🧠 Solving problems and practicing DSA in Java
+- 🎨 Building responsive interfaces with HTML, CSS and JavaScript
 - 🤖 Exploring AI integration in web applications
-- 🛠️ Developing my own programming language — MiniLang
 - 🎯 Preparing for software engineering placements in 2027
 - 🤝 Open to internships and entry-level opportunities
 
@@ -35,7 +34,6 @@ I'm passionate about full-stack web development, artificial intelligence and pro
 - 🔧 Backend development with Node.js and Express
 - 🗄️ Database management with SQL and MongoDB
 - 🤖 AI integration, LLMs and RAG
-- 🧩 Daily DSA practice and aptitude preparation
 - 🏗️ System design and software architecture fundamentals
 
 ---
@@ -46,7 +44,7 @@ I'm passionate about full-stack web development, artificial intelligence and pro
 
 | Category | Technologies |
 |---|---|
-| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
 | **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) |
 | **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
@@ -54,32 +52,26 @@ I'm passionate about full-stack web development, artificial intelligence and pro
 
 </div>
 
+---
+
 ## 💼 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>💻 MiniLang — Compiler & Interpreter</h3>
-<img src="https://img.shields.io/badge/Major_Project-7C3AED?style=flat-square" />
-<img src="https://img.shields.io/badge/Compiler_Design-007ACC?style=flat-square" />
-<p>A custom programming language built from scratch with a compiler, interpreter, bytecode virtual machine and interactive web IDE.</p>
+<h3>🧭 TechSaarthi</h3>
+<img src="https://img.shields.io/badge/MERN_Stack-47A248?style=flat-square" />
+<img src="https://img.shields.io/badge/Full--Stack-007ACC?style=flat-square" />
+<p>A full-stack web application developed using the MERN stack with a React frontend and an Express backend connected to MongoDB.</p>
 <ul>
-<li>⚙️ Lexical and syntax analysis</li>
-<li>🌳 Interactive syntax tree visualization</li>
-<li>🐛 Step-by-step debugger</li>
-<li>🚀 Code optimization</li>
-<li>📝 Monaco code editor</li>
-<li>🖥️ Bytecode virtual machine</li>
+<li>⚛️ React-based frontend</li>
+<li>⚡ Vite development environment</li>
+<li>🖥️ Node.js backend</li>
+<li>🔧 Express server</li>
+<li>🗄️ MongoDB database integration</li>
 </ul>
 <p><b>Tech Stack</b></p>
-<p>Python • FastAPI • React • Monaco Editor • SQLite</p>
-<a href="https://github.com/adarshadarshkushwaha-ux/MiniLang">
-<img src="https://img.shields.io/badge/View%20Repository-MiniLang-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="MiniLang repository" />
-</a>
-<br/><br/>
-<a href="https://minilang-compiler-playground-adarsh.resourcefulhamster64.chatgpt.site">
-<img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MiniLang Live Demo" />
-</a>
+<p>React • Vite • Node.js • Express • MongoDB</p>
 </td>
 <td width="50%" valign="top">
 <h3>🌐 Personal Portfolio</h3>
@@ -116,7 +108,7 @@ I'm passionate about full-stack web development, artificial intelligence and pro
 <li>🌐 Multilingual interface</li>
 </ul>
 <p><b>Tech Stack</b></p>
-<p>TypeScript • React • Vite • Gemini AI • Recharts</p>
+<p>React • Vite • Gemini AI • Recharts</p>
 <a href="https://github.com/adarshadarshkushwaha-ux/EduTrack">
 <img src="https://img.shields.io/badge/View%20Repository-EduTrack-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="EduTrack repository" />
 </a>
@@ -145,7 +137,7 @@ I'm passionate about full-stack web development, artificial intelligence and pro
 
 ---
 
-## 🤖 AI & Full-Stack Projects
+## 🤖 More Projects
 
 <table>
 <tr>
@@ -178,19 +170,6 @@ I'm passionate about full-stack web development, artificial intelligence and pro
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🏦 Loan Default Risk Prediction System</h3>
-<p>An academic machine learning project that studies loan default and serious delinquency risk using historical loan data.</p>
-<ul>
-<li>📊 Data preprocessing</li>
-<li>🧠 Logistic regression</li>
-<li>🌳 Random forest classification</li>
-<li>📈 Model performance evaluation</li>
-<li>📉 Interactive risk dashboard</li>
-</ul>
-<p><b>Tech Stack</b></p>
-<p>Python • Pandas • NumPy • Scikit-learn</p>
-</td>
-<td width="50%" valign="top">
 <h3>🎵 Jashn Music</h3>
 <p>A music web application designed for Indian weddings, celebrations and parties, helping users find songs for different occasions.</p>
 <ul>
@@ -202,21 +181,6 @@ I'm passionate about full-stack web development, artificial intelligence and pro
 </ul>
 <p><b>Tech Stack</b></p>
 <p>MongoDB • MySQL</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🧭 TechSaarthi</h3>
-<p>A full-stack web application developed using the MERN stack with a React frontend and an Express backend connected to MongoDB.</p>
-<ul>
-<li>⚛️ React-based frontend</li>
-<li>⚡ Vite development environment</li>
-<li>🖥️ Node.js backend</li>
-<li>🔧 Express server</li>
-<li>🗄️ MongoDB database integration</li>
-</ul>
-<p><b>Tech Stack</b></p>
-<p>React • Vite • Node.js • Express • MongoDB</p>
 </td>
 <td width="50%" valign="top">
 <h3>🛒 CampusCart</h3>
@@ -242,49 +206,6 @@ I'm passionate about full-stack web development, artificial intelligence and pro
 |---|---|---|
 | 📚 **Data Atlas** | Big Data exam preparation platform covering 46 topics across five units, with progress tracking and revision tools. | Web Application |
 | 🎟️ **Smart Event Ticketing** | A web-based application for managing event tickets. | PHP, SQL |
-| 🩸 **Give Life** | A DataCamp machine learning project predicting future blood donations using historical donor data. | Python, TPOT |
-| 🧩 **MiniLang Workbench** | A VS Code extension prototype with syntax highlighting, interpreter integration and error diagnostics. | Node.js, VS Code API, PyQt5 |
-
----
-
-## 🧠 DSA & Problem Solving
-
-I'm consistently improving my problem-solving skills by practicing Data Structures and Algorithms using Java.
-
-<p align="center">
-<a href="https://leetcode.com/u/Adarshkushwaha007/">
-<img src="https://img.shields.io/badge/LeetCode-Adarshkushwaha007-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode profile" />
-</a>
-<a href="https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA">
-<img src="https://img.shields.io/badge/DSA-Solutions-181717?style=for-the-badge&logo=github&logoColor=white" alt="DSA repository" />
-</a>
-<img src="https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-</p>
-
-### 📌 Topics I Practice
-
-- Arrays and Strings
-- Linked Lists
-- Stacks and Queues
-- Binary Trees and BST
-- HashMap and HashSet
-- Searching and Sorting
-- Recursion and Backtracking
-- Sliding Window and Two Pointers
-- Bit Manipulation
-- Dynamic Programming
-- Greedy Algorithms
-- BFS and DFS
-
-### 📊 LeetCode Statistics
-
-<div align="center">
-
-<a href="https://leetcode.com/u/Adarshkushwaha007/">
-<img src="https://leetcard.jacoblin.cool/Adarshkushwaha007?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Statistics" />
-</a>
-
-</div>
 
 ---
 
@@ -344,10 +265,6 @@ I'm always interested in learning new technologies, collaborating on projects an
 
 <a href="https://github.com/adarshadarshkushwaha-ux">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-<a href="https://leetcode.com/u/Adarshkushwaha007/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
 </a>
 
 <br/><br/>
